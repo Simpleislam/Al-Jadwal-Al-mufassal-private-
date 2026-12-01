@@ -1,11 +1,11 @@
 # Privacy Policy: Al-Jadwal al-Mufassal
 
 **App:** Al-Jadwal al-Mufassal (الجدول المفصّل في القراءات العشر)
-**Package name:** `com.simpleislam.aljadwal`
+**Package name (Android) and bundle ID (iPhone):** `com.simpleislam.aljadwal`
 **Developer:** simpleIslam
-**Effective date:** 6 November 2026
+**Effective date:** 1 December 2026 (updated for the iPhone app)
 
-This privacy policy explains how the Al-Jadwal al-Mufassal app for Android ("the app") handles information.
+This privacy policy explains how the Al-Jadwal al-Mufassal app for Android and for iPhone ("the app") handles information.
 In short: **the app does not collect, store on a server, share or sell any personal data.**
 
 ## Information we collect
@@ -25,8 +25,8 @@ The app contains:
 All the content of the app (the tables of al-Jadwal al-Mufassal, the index, the fonts and the PDF reader)
 is packaged inside the app. The app works fully offline and does not send any information over the internet.
 
-The app has Android's "internet" permission only because it displays its own built-in pages through Android's
-web view component. It does not use this permission to connect to any server.
+On Android, the app has the "internet" permission only because it displays its own built-in pages through Android's
+web view component. It does not use this permission to connect to any server. The iPhone app asks for no permissions.
 
 If you tap a link to an outside website, it opens in your phone's own web browser, outside the app.
 That website's own privacy policy then applies.
@@ -39,11 +39,12 @@ The app saves a small amount of information **only on your device** so that it w
 - the last page you opened, so you can continue where you stopped.
 
 This information never leaves your device through the app. It is not linked to you and is not visible
-to the developer. If you have turned on Android's own device backup, Android may include these settings in
-your personal backup, under your Google account and Google's privacy policy.
+to the developer. If you have turned on your phone's own backup (Android's device backup, or iCloud Backup or a
+computer backup on iPhone), it may include these settings in your personal backup, under your Google or Apple
+account and that company's privacy policy.
 
-You can delete it at any time by clearing the app's storage (Settings, Apps, Al-Jadwal, Storage, Clear storage)
-or by uninstalling the app.
+You can delete it at any time by uninstalling the app, or on Android by clearing the app's storage (Settings, Apps,
+Al-Jadwal, Storage, Clear storage).
 
 ## Sharing of information
 
