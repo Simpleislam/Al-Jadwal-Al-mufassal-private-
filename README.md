@@ -64,5 +64,5 @@ If this policy changes, the new version will be published on this page with a ne
 
 ## Contact
 
-If you have any questions about this privacy policy, please open an issue on this repository:
+If you have any questions about this privacy policy, please email **simpleislamapps@gmail.com** or open an issue on this repository:
 https://github.com/Simpleislam/Al-Jadwal-Al-mufassal-private-/issues
